@@ -1,4 +1,4 @@
-[![Matias Arias, Software Engineer — a desk overlooking San Juan and the Andes at sunset. View my portfolio.](assets/profile-cover.png)](https://matiasarias.vercel.app/)
+[![Matias Arias, Software Engineer — a lamplit desk overlooking San Juan and the Andes at midnight. View my portfolio.](assets/profile-cover.png)](https://matiasarias.vercel.app/)
 
 # Hey, I’m Mati 👋
 

@@ -1,20 +1,28 @@
-# Hey, I’m Matias Arias 👋
+[![Matias Arias, Software Engineer — a desk overlooking the city skyline at blue hour](assets/profile-cover.png)](https://matiasarias.vercel.app/)
 
-🔷 **Software Engineer · Frontend · Fintech & Banking**
+# Hey, I’m Mati 👋
 
-I’m from San Juan, Argentina. I build accessible web apps with **React, TypeScript, and Next.js**, and backend-for-frontend services with **Node.js and NestJS**.
+I’m a **frontend-focused software engineer** from San Juan, Argentina. I build accessible interfaces with **React, TypeScript and Next.js** and the services behind them with **Node.js and NestJS**.
 
-## 🔹 What I built at Santander
+## 🌄 Two ways to explore my work
 
-I spent 3+ years on the Investments team at **Santander Tecnología Argentina**. I worked with design and business teams to define flows, then helped launch them, monitor them, and resolve production issues.
+⚡ **[My portfolio](https://matiasarias.vercel.app/)** · [Code](https://github.com/matiarias/my-portfolio)<br>
+Spend an evening at Punta Negra, San Juan. Press play and watch the cabin light up across the lake.
 
-- 📱 **Dólar MEP on mobile** — Built the buy and sell flows from scratch. The linked accounts feature I added supports **thousands of operations a day**.
-- 📈 **Markets & Tenders on Home Banking** — Took both features from Figma to production with microfrontends so customers could explore investments and submit bids online.
+🐈 **[Tokyo at night](https://mati-arias-portfolio.vercel.app/en)** · [Code](https://github.com/matiarias/portfolio-experimental)<br>
+Follow my cat Paris down a Tokyo alley, or switch to reading mode to explore at your own pace.
 
-## 🟣 How I work with AI
+## 🏦 What I built at Santander
 
-I use **Claude Code, OpenAI Codex, GitHub Copilot, and Devin** to explore technical options, turn requirements into specs, plan implementation, and coordinate focused tasks across subagents.
+I spent **3+ years** on the Investments team at Santander Tecnología Argentina.
 
-🌎 **Open to remote frontend roles**
+- **Dólar MEP** — I built the mobile UI and backend for buying and selling dollars. The linked accounts feature handles **thousands of transactions a day**.
+- **Markets & Tenders** — I replaced legacy screens with React microfrontends so customers could check prices and submit bids in one place.
 
-[⚡ Portfolio](https://matiasarias.vercel.app/) · [🤝 LinkedIn](https://www.linkedin.com/in/matiasarias27/) · [📬 Email](mailto:maticarlosarias@gmail.com)
+I also tested investment flows with the **NVDA screen reader** and investigated production issues with Kibana and OpenShift.
+
+## 🛠️ How I work with AI
+
+I use **Claude Code, OpenAI Codex, GitHub Copilot, Devin and OpenCode** to compare approaches, turn requirements into specs and split implementation tasks across agents.
+
+🌎 **Open to remote frontend roles** · [🤝 LinkedIn](https://www.linkedin.com/in/matiasarias27/) · [📬 Email](mailto:maticarlosarias@gmail.com)
